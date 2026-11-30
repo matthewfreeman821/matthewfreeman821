@@ -57,7 +57,13 @@ A **Node.js/SQLite workflow engine** with fenced worker leases, idempotent ackno
 
 [Explore the free lab](https://matthewfreeman821.github.io/durable-lab/) · [Persistence and recovery tests](https://github.com/matthewfreeman821/durable-lab/blob/main/test/store.test.ts)
 
-These four demos use free static hosting. Their optional servers run locally; no paid AI API or hosted database is required.
+### [QuietIndex](https://github.com/matthewfreeman821/quiet-index)
+
+A **React/Node.js private document search app** with SQLite FTS5/BM25, optional local MiniLM embeddings, hybrid rank fusion, and source-line citations. Model downloads require consent; queries and document processing stay local. The hosted demo uses fictional samples. The local database is unencrypted and intended for a trusted single machine.
+
+[Try the free sample library](https://matthewfreeman821.github.io/quiet-index/) · [Search and persistence tests](https://github.com/matthewfreeman821/quiet-index/blob/main/test/store.test.ts) · [Actual offline model check](https://github.com/matthewfreeman821/quiet-index/blob/main/test/model-smoke.ts)
+
+These five demos use free static hosting. Their optional servers run locally; no paid AI API or hosted database is required.
 
 ## Technical foundation
 
