@@ -33,6 +33,32 @@ A local-first book catalog built with **Python, FastAPI, SQLite, JavaScript, and
 
 A visual story-planning workspace for characters, places, events, and relationships. Public overview available; source and product previews are being prepared. It is not presented as a finished release.
 
+### [Grainfall](https://github.com/matthewfreeman821/grainfall)
+
+A deterministic falling-sand sandbox built with **TypeScript, React, WebGPU, and a WebSocket relay**. CPU/GPU simulation and hash-checked lockstep rooms make state agreement inspectable. The hosted demo runs solo; multiplayer requires a locally run relay.
+
+[Play the free demo](https://matthewfreeman821.github.io/grainfall/) · [Architecture and setup](https://github.com/matthewfreeman821/grainfall/blob/main/README.md)
+
+### [Quorum Lab](https://github.com/matthewfreeman821/quorum-lab)
+
+An interactive **Raft simulator** for elections, replication, crashes, partitions, and recovery. A seeded model, log inspector, and guided scenarios explain majority commit and the replacement of uncommitted minority entries. It is an educational model, not a production consensus library.
+
+[Explore the free lab](https://matthewfreeman821.github.io/quorum-lab/) · [Model and limitations](https://github.com/matthewfreeman821/quorum-lab/blob/main/README.md)
+
+### [Agent Flight Recorder](https://github.com/matthewfreeman821/agent-flight-recorder)
+
+A **React dashboard, local SQLite collector, and TypeScript SDK** for explicit agent-operation traces. Nested spans, ordered snapshots, error inspection, and visual replay help explain execution. Replay never reruns tools; payload capture is opt-in and redaction is best-effort.
+
+[Explore the free demo](https://matthewfreeman821.github.io/agent-flight-recorder/) · [Collector and SDK tests](https://github.com/matthewfreeman821/agent-flight-recorder/blob/main/test/collector.test.ts)
+
+### [DurableLab](https://github.com/matthewfreeman821/durable-lab)
+
+A **Node.js/SQLite workflow engine** with fenced worker leases, idempotent acknowledgments, durable timers, and bounded retries. A browser simulator shares its transition logic; real workers run as local processes. At-least-once attempts are explicit, without claiming exactly-once external side effects.
+
+[Explore the free lab](https://matthewfreeman821.github.io/durable-lab/) · [Persistence and recovery tests](https://github.com/matthewfreeman821/durable-lab/blob/main/test/store.test.ts)
+
+These four demos use free static hosting. Their optional servers run locally; no paid AI API or hosted database is required.
+
 ## Technical foundation
 
 **Interfaces:** React, TypeScript, JavaScript, frontend architecture
