@@ -5,9 +5,15 @@
 **Senior Software Engineer**
 React & TypeScript · Java & Spring Boot · AI-assisted development
 
-[Explore my engineering portfolio](https://matthewfreeman821.github.io/) · [BenchFlow](https://github.com/matthewfreeman821/benchflow) · [Shelf Sense](https://github.com/matthewfreeman821/shelf-sense)
+[Explore my engineering portfolio](https://matthewfreeman821.github.io/) · [Try DispatchRoom](https://matthewfreeman821.github.io/dispatch-room/) · [BenchFlow](https://github.com/matthewfreeman821/benchflow) · [Shelf Sense](https://github.com/matthewfreeman821/shelf-sense)
 
 I build interfaces and services with explicit boundaries, practical tradeoffs, and behavior-based verification. My public projects make the implementation and its limitations inspectable.
+
+## Featured build: [DispatchRoom](https://github.com/matthewfreeman821/dispatch-room)
+
+**Close a road. Replan the fleet.** A logistics planner built with **React/TypeScript, Java/Spring Boot, and PostgreSQL**. Four vehicles and 30 time-windowed deliveries are planned against capacity, service windows, and a return deadline. Close a bridge or add an urgent stop and the fleet is replanned; unreachable deliveries are explained rather than hidden. A browser-worker engine and an independent Java implementation return identical plans on four shared scenarios. Revision-checked writes reject stale updates, and interrupted background jobs recompute after a restart. The network and deliveries are fictional, and the routing heuristic is not guaranteed optimal.
+
+[Close a road in the free demo](https://matthewfreeman821.github.io/dispatch-room/) · [PostgreSQL integration tests](https://github.com/matthewfreeman821/dispatch-room/blob/main/server/src/test/java/dev/dispatchroom/ApiTest.java) · [Cross-language parity test](https://github.com/matthewfreeman821/dispatch-room/blob/main/server/src/test/java/dev/dispatchroom/EngineTest.java)
 
 ## How I work with AI
 
@@ -63,7 +69,7 @@ A **React/Node.js private document search app** with SQLite FTS5/BM25, optional 
 
 [Try the free sample library](https://matthewfreeman821.github.io/quiet-index/) · [Search and persistence tests](https://github.com/matthewfreeman821/quiet-index/blob/main/test/store.test.ts) · [Actual offline model check](https://github.com/matthewfreeman821/quiet-index/blob/main/test/model-smoke.ts)
 
-These five demos use free static hosting. Their optional servers run locally; no paid AI API or hosted database is required.
+DispatchRoom and these five demos use free static hosting. Their optional servers run locally; no paid AI API or hosted database is required.
 
 ## Technical foundation
 
